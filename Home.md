@@ -28,3 +28,6 @@ em seguida: `sudo apt-get install mysql-server`
 -Abrir o Prompt de comando no diretório do projeto
 
 -Digitar `node server.js` para iniciar o servidor
+
+-Abra seu browser de preferência e acesse:
+[http://localhost:3000/](http://localhost:3000/)
