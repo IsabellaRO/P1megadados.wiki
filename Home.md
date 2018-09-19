@@ -17,8 +17,10 @@ em seguida: `sudo apt-get install mysql-server`
 -Digitar: `npm install` para instalar dependências
 
 ### Configurando o database localmente
-
+-Abrir o Prompt de comando na pasta dbtechedu dentro do diretório do projeto e digitar: `mysql -u root -p` e insira sua senha para acessar o MySQL Server
+-Digitar: `source create.sql`, `source alter.sql` e `source inserts.sql`, para criar o banco de dados já com dados inseridos.
 
 ## **Executando o projeto**
 -Abrir o Prompt de comando no diretório do projeto
+
 -Digitar `node server.js` para iniciar o servidor
