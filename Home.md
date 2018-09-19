@@ -1,4 +1,4 @@
-# ** Bem Vindxs ao sistema de gerenciamento do TechEdu!**
+# Bem Vindos(as) ao sistema de gerenciamento do TechEdu!
 
 ## **Guia de instalação**
 Instalação do Node (em Ubuntu)
